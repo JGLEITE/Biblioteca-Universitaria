@@ -1,0 +1,6 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/mysql-connector-j-9.5.0.jar", // Substitua pelo nome exato do seu arquivo JAR
+        "lib/**/*.jar" // Se quiser incluir todos os JARs da pasta lib
+    ]
+}
